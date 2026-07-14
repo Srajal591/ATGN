@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acme Corp — Company Profile | DataHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="#" class="header-logo" aria-label="DataHub Home">
+        <div class="logo-mark">DH</div>
+        <span class="logo-text">DataHub</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link">Companies</a></li>
+          <li><a href="#" class="nav-link">Contacts</a></li>
+          <li><a href="#" class="nav-link">Intent</a></li>
+          <li><a href="#" class="nav-link">Solutions</a></li>
+          <li><a href="#" class="nav-link">Pricing</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-icon" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <a href="#" class="btn btn-outline">Log In</a>
+        <a href="#" class="btn btn-primary">Free Trial</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#" class="nav-link">Companies</a></li>
+        <li><a href="#" class="nav-link">Contacts</a></li>
+        <li><a href="#" class="nav-link">Intent</a></li>
+        <li><a href="#" class="nav-link">Solutions</a></li>
+        <li><a href="#" class="nav-link">Pricing</a></li>
+        <li><a href="#" class="btn btn-primary mobile-cta">Free Trial</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero-section" aria-labelledby="company-name">
+    <div class="hero-inner container">
+
+      <!-- Left: Company identity + CTAs -->
+      <div class="hero-main">
+        <div class="hero-top">
+          <div class="company-logo-wrap">
+            <img
+              src="https://picsum.photos/seed/acme-logo/80/80"
+              alt="Acme Corp logo"
+              class="company-logo"
+              width="80"
+              height="80"
+              loading="lazy"
+            />
+          </div>
+          <div class="hero-identity">
+            <div class="hero-badges">
+              <span class="badge badge-verified">Verified</span>
+              <span class="badge badge-industry">Technology</span>
+            </div>
+            <h1 class="company-name" id="company-name">Acme Corporation</h1>
+            <p class="company-tagline">
+              Global leader in enterprise technology solutions, cloud infrastructure,
+              and digital transformation services.
+            </p>
+            <div class="hero-meta">
+              <span class="hero-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Seattle, WA
+              </span>
+              <span class="hero-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                acmecorp.com
+              </span>
+              <span class="hero-meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                Est. 1994
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Contact Acme Corp
+          </button>
+          <button class="btn btn-outline btn-lg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Report
+          </button>
+          <button class="btn btn-ghost btn-lg">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            Save
+          </button>
+        </div>
+      </div>
+
+      <!-- Right: Quick info card -->
+      <aside class="hero-info-card" aria-label="Company quick facts">
+        <h2 class="info-card-title">Company Overview</h2>
+        <ul class="info-card-list">
+          <li class="info-card-item">
+            <span class="info-label">Revenue</span>
+            <span class="info-value">$514.0B</span>
+          </li>
+          <li class="info-card-item">
+            <span class="info-label">Employees</span>
+            <span class="info-value">1.54M+</span>
+          </li>
+          <li class="info-card-item">
+            <span class="info-label">Industry</span>
+            <span class="info-value">Technology / E-Commerce</span>
+          </li>
+          <li class="info-card-item">
+            <span class="info-label">Founded</span>
+            <span class="info-value">1994</span>
+          </li>
+          <li class="info-card-item">
+            <span class="info-label">HQ</span>
+            <span class="info-value">Seattle, WA, USA</span>
+          </li>
+          <li class="info-card-item">
+            <span class="info-label">Website</span>
+            <a href="#" class="info-link">acmecorp.com</a>
+          </li>
+          <li class="info-card-item">
+            <span class="info-label">SIC Code</span>
+            <span class="info-value">5961 — Catalog Retail</span>
+          </li>
+          <li class="info-card-item">
+            <span class="info-label">Stock</span>
+            <span class="info-value stock-up">ACME · $185.42 ▲ 1.3%</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== MAIN CONTENT + SIDEBAR LAYOUT ===== -->
+  <div class="page-layout container">
+
+    <!-- ===== MAIN CONTENT COLUMN ===== -->
+    <main class="main-content" id="main-content">
+
+      <!-- === COMPANY METRICS === -->
+      <section class="metrics-section card-section" aria-labelledby="metrics-title">
+        <h2 class="section-title" id="metrics-title">Company Metrics</h2>
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <div class="metric-icon metric-icon--revenue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div class="metric-body">
+              <span class="metric-label">Annual Revenue</span>
+              <span class="metric-value">$514.0B</span>
+              <span class="metric-change positive">+9.4% YoY</span>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon metric-icon--employees" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="metric-body">
+              <span class="metric-label">Employees</span>
+              <span class="metric-value">1,540,000+</span>
+              <span class="metric-change positive">+3.2% YoY</span>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon metric-icon--industry" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div class="metric-body">
+              <span class="metric-label">Industry</span>
+              <span class="metric-value">Technology</span>
+              <span class="metric-sub">E-Commerce · Cloud</span>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon metric-icon--founded" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div class="metric-body">
+              <span class="metric-label">Founded</span>
+              <span class="metric-value">1994</span>
+              <span class="metric-sub">30+ years in business</span>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon metric-icon--location" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="metric-body">
+              <span class="metric-label">Headquarters</span>
+              <span class="metric-value">Seattle, WA</span>
+              <span class="metric-sub">United States</span>
+            </div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-icon metric-icon--web" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div class="metric-body">
+              <span class="metric-label">Website</span>
+              <a href="#" class="metric-link">acmecorp.com</a>
+              <span class="metric-sub">Public Company</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- === ABOUT COMPANY === -->
+      <section class="about-section card-section" aria-labelledby="about-title">
+        <h2 class="section-title" id="about-title">About Acme Corporation</h2>
+        <div class="about-content">
+          <p class="about-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Acme Corporation
+            is a multinational technology and e-commerce conglomerate, offering a broad
+            range of products and services including cloud computing, digital streaming,
+            artificial intelligence, and consumer electronics. Founded in 1994 and
+            headquartered in Seattle, Washington, Acme has grown from a modest online
+            bookstore into one of the world's most valuable companies.
+          </p>
+          <div class="about-extra" id="about-extra" aria-hidden="true">
+            <p class="about-text">
+              Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
+              doloremque laudantium. Nemo enim ipsam voluptatem quia voluptas sit aspernatur
+              aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione
+              voluptatem sequi nesciunt. Acme's cloud division alone serves millions of
+              enterprise customers across 190 countries, providing scalable infrastructure,
+              machine learning APIs, and managed databases.
+            </p>
+            <p class="about-text">
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
+              praesentium voluptatum deleniti atque corrupti quos dolores. Acme continues
+              to invest heavily in logistics automation, satellite internet, and next-generation
+              semiconductors, positioning itself at the forefront of the fourth industrial
+              revolution.
+            </p>
+          </div>
+          <button class="btn btn-text read-more-btn" id="read-more-btn" aria-expanded="false">
+            <span class="read-more-label"></span>Read More</span>
+            <svg class="read-more-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- === KEY CONTACTS === -->
+      <section class="contacts-section card-section" aria-labelledby="contacts-title">
+        <div class="section-header-row">
+          <h2 class="section-title" id="contacts-title">Key Contacts</h2>
+          <a href="#" class="btn btn-outline btn-sm">View All Contacts</a>
+        </div>
+        <div class="contacts-grid">
+
+          <article class="contact-card">
+            <img
+              src="https://picsum.photos/seed/contact1/80/80"
+              alt="Portrait of Jane M."
+              class="contact-avatar"
+              width="80" height="80"
+              loading="lazy"
+            />
+            <div class="contact-info">
+              <h3 class="contact-name">Jane M.</h3>
+              <p class="contact-role">Chief Executive Officer</p>
+              <div class="contact-actions">
+                <a href="mailto:jane@acmecorp.com" class="contact-link" aria-label="Email Jane M.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  Email
+                </a>
+                <a href="tel:+1-555-000-0001" class="contact-link" aria-label="Call Jane M.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Phone
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <img
+              src="https://picsum.photos/seed/contact2/80/80"
+              alt="Portrait of Robert K."
+              class="contact-avatar"
+              width="80" height="80"
+              loading="lazy"
+            />
+            <div class="contact-info">
+              <h3 class="contact-name">Robert K.</h3>
+              <p class="contact-role">Chief Financial Officer</p>
+              <div class="contact-actions">
+                <a href="mailto:robert@acmecorp.com" class="contact-link" aria-label="Email Robert K.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  Email
+                </a>
+                <a href="tel:+1-555-000-0002" class="contact-link" aria-label="Call Robert K.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Phone
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <img
+              src="https://picsum.photos/seed/contact3/80/80"
+              alt="Portrait of Sandra L."
+              class="contact-avatar"
+              width="80" height="80"
+              loading="lazy"
+            />
+            <div class="contact-info">
+              <h3 class="contact-name">Sandra L.</h3>
+              <p class="contact-role">Chief Technology Officer</p>
+              <div class="contact-actions">
+                <a href="mailto:sandra@acmecorp.com" class="contact-link" aria-label="Email Sandra L.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  Email
+                </a>
+                <a href="tel:+1-555-000-0003" class="contact-link" aria-label="Call Sandra L.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Phone
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <img
+              src="https://picsum.photos/seed/contact4/80/80"
+              alt="Portrait of Marcus T."
+              class="contact-avatar"
+              width="80" height="80"
+              loading="lazy"
+            />
+            <div class="contact-info">
+              <h3 class="contact-name">Marcus T.</h3>
+              <p class="contact-role">VP of Sales</p>
+              <div class="contact-actions">
+                <a href="mailto:marcus@acmecorp.com" class="contact-link" aria-label="Email Marcus T.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  Email
+                </a>
+                <a href="tel:+1-555-000-0004" class="contact-link" aria-label="Call Marcus T.">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Phone
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- === COMPANY DETAILS (TWO COLUMN) === -->
+      <section class="details-section card-section" aria-labelledby="details-title">
+        <h2 class="section-title" id="details-title">Company Details</h2>
+        <div class="details-grid">
+
+          <article class="detail-card">
+            <h3 class="detail-card-title">Business Information</h3>
+            <ul class="detail-list">
+              <li class="detail-item"><span class="detail-key">Legal Name</span><span class="detail-val">Acme Corporation Inc.</span></li>
+              <li class="detail-item"><span class="detail-key">Parent Company</span><span class="detail-val">Acme Holdings LLC</span></li>
+              <li class="detail-item"><span class="detail-key">Business Type</span><span class="detail-val">Public Company</span></li>
+              <li class="detail-item"><span class="detail-key">Stock Exchange</span><span class="detail-val">NASDAQ: ACME</span></li>
+              <li class="detail-item"><span class="detail-key">Fiscal Year</span><span class="detail-val">January – December</span></li>
+            </ul>
+          </article>
+
+          <article class="detail-card">
+            <h3 class="detail-card-title">Location Details</h3>
+            <ul class="detail-list">
+              <li class="detail-item"><span class="detail-key">Address</span><span class="detail-val">410 Terry Ave N, Seattle, WA 98109</span></li>
+              <li class="detail-item"><span class="detail-key">Country</span><span class="detail-val">United States</span></li>
+              <li class="detail-item"><span class="detail-key">Region</span><span class="detail-val">Pacific Northwest</span></li>
+              <li class="detail-item"><span class="detail-key">Offices</span><span class="detail-val">75+ worldwide</span></li>
+              <li class="detail-item"><span class="detail-key">Data Centers</span><span class="detail-val">32 regions globally</span></li>
+            </ul>
+          </article>
+
+          <article class="detail-card">
+            <h3 class="detail-card-title">Industry Classification</h3>
+            <ul class="detail-list">
+              <li class="detail-item"><span class="detail-key">Primary SIC</span><span class="detail-val">5961 — Catalog &amp; Mail-Order</span></li>
+              <li class="detail-item"><span class="detail-key">NAICS Code</span><span class="detail-val">454110 — E-Commerce</span></li>
+              <li class="detail-item"><span class="detail-key">Sector</span><span class="detail-val">Consumer Discretionary</span></li>
+              <li class="detail-item"><span class="detail-key">Sub-sector</span><span class="detail-val">Internet &amp; Direct Marketing</span></li>
+            </ul>
+          </article>
+
+          <article class="detail-card">
+            <h3 class="detail-card-title">Contact &amp; Digital</h3>
+            <ul class="detail-list">
+              <li class="detail-item"><span class="detail-key">Phone</span><span class="detail-val">+1 (206) 555-0100</span></li>
+              <li class="detail-item"><span class="detail-key">Website</span><a href="#" class="detail-link">acmecorp.com</a></li>
+              <li class="detail-item"><span class="detail-key">LinkedIn</span><a href="#" class="detail-link">linkedin.com/company/acme</a></li>
+              <li class="detail-item"><span class="detail-key">Twitter/X</span><a href="#" class="detail-link">@AcmeCorp</a></li>
+              <li class="detail-item"><span class="detail-key">Email Domain</span><span class="detail-val">acmecorp.com</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- === TABS SECTION === -->
+      <section class="tabs-section card-section" aria-labelledby="tabs-section-title">
+        <h2 class="section-title" id="tabs-section-title">Company Intelligence</h2>
+
+        <div class="tabs-container" role="tablist" aria-label="Company intelligence tabs">
+          <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-overview" id="tab-btn-overview" data-tab="tab-overview">Overview</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-financials" id="tab-btn-financials" data-tab="tab-financials">Financials</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-technologies" id="tab-btn-technologies" data-tab="tab-technologies">Technologies</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-locations" id="tab-btn-locations" data-tab="tab-locations">Locations</button>
+        </div>
+
+        <!-- Tab: Overview -->
+        <div class="tab-panel active" id="tab-overview" role="tabpanel" aria-labelledby="tab-btn-overview">
+          <div class="tab-content-grid">
+            <div class="tab-content-main">
+              <h3 class="tab-panel-title">Business Overview</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Acme Corporation operates across five major business segments: retail marketplace, cloud computing, digital advertising, subscription services, and physical stores. The company's mission is to be Earth's most customer-centric company.</p>
+              <div class="overview-stats">
+                <div class="overview-stat"><span class="ostat-val">2.4B</span><span class="ostat-label">Active Customers</span></div>
+                <div class="overview-stat"><span class="ostat-val">500M+</span><span class="ostat-label">Products Listed</span></div>
+                <div class="overview-stat"><span class="ostat-val">190</span><span class="ostat-label">Countries Served</span></div>
+                <div class="overview-stat"><span class="ostat-val">75+</span><span class="ostat-label">Office Locations</span></div>
+              </div>
+            </div>
+            <div class="tab-content-side">
+              <img
+                src="https://picsum.photos/seed/acme-overview/400/260"
+                alt="Acme Corporation overview visual"
+                class="tab-image"
+                width="400" height="260"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab: Financials -->
+        <div class="tab-panel" id="tab-financials" role="tabpanel" aria-labelledby="tab-btn-financials" hidden>
+          <h3 class="tab-panel-title">Financial Highlights</h3>
+          <div class="financials-grid">
+            <div class="fin-card">
+              <span class="fin-year">FY 2024</span>
+              <span class="fin-metric">Total Revenue</span>
+              <span class="fin-value">$514.0B</span>
+              <span class="fin-change positive">+10.1%</span>
+            </div>
+            <div class="fin-card">
+              <span class="fin-year">FY 2024</span>
+              <span class="fin-metric">Net Income</span>
+              <span class="fin-value">$30.4B</span>
+              <span class="fin-change positive">+8.6%</span>
+            </div>
+            <div class="fin-card">
+              <span class="fin-year">FY 2024</span>
+              <span class="fin-metric">Operating Income</span>
+              <span class="fin-value">$36.9B</span>
+              <span class="fin-change positive">+12.3%</span>
+            </div>
+            <div class="fin-card">
+              <span class="fin-year">FY 2024</span>
+              <span class="fin-metric">Free Cash Flow</span>
+              <span class="fin-value">$21.4B</span>
+              <span class="fin-change positive">+5.2%</span>
+            </div>
+            <div class="fin-card">
+              <span class="fin-year">FY 2024</span>
+              <span class="fin-metric">R&amp;D Spend</span>
+              <span class="fin-value">$85.6B</span>
+              <span class="fin-change positive">+7.8%</span>
+            </div>
+            <div class="fin-card">
+              <span class="fin-year">FY 2024</span>
+              <span class="fin-metric">Market Cap</span>
+              <span class="fin-value">$1.9T</span>
+              <span class="fin-change positive">+22.0%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab: Technologies -->
+        <div class="tab-panel" id="tab-technologies" role="tabpanel" aria-labelledby="tab-btn-technologies" hidden>
+          <h3 class="tab-panel-title">Technology Stack</h3>
+          <div class="tech-categories">
+            <div class="tech-category">
+              <h4 class="tech-cat-title">Cloud &amp; Infrastructure</h4>
+              <div class="tech-tags">
+                <span class="tech-tag">Acme Web Services</span>
+                <span class="tech-tag">Kubernetes</span>
+                <span class="tech-tag">Terraform</span>
+                <span class="tech-tag">Ansible</span>
+                <span class="tech-tag">Docker</span>
+              </div>
+            </div>
+            <div class="tech-category">
+              <h4 class="tech-cat-title">Development</h4>
+              <div class="tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">C++</span>
+              </div>
+            </div>
+            <div class="tech-category">
+              <h4 class="tech-cat-title">Data &amp; Analytics</h4>
+              <div class="tech-tags">
+                <span class="tech-tag">Apache Spark</span>
+                <span class="tech-tag">Redshift</span>
+                <span class="tech-tag">Kinesis</span>
+                <span class="tech-tag">Glue</span>
+                <span class="tech-tag">Athena</span>
+              </div>
+            </div>
+            <div class="tech-category">
+              <h4 class="tech-cat-title">Marketing &amp; CRM</h4>
+              <div class="tech-tags">
+                <span class="tech-tag">Salesforce</span>
+                <span class="tech-tag">HubSpot</span>
+                <span class="tech-tag">Marketo</span>
+                <span class="tech-tag">Segment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab: Locations -->
+        <div class="tab-panel" id="tab-locations" role="tabpanel" aria-labelledby="tab-btn-locations" hidden>
+          <h3 class="tab-panel-title">Global Locations</h3>
+          <div class="locations-list">
+            <article class="location-item">
+              <div class="location-pin" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="location-info">
+                <strong>Seattle, WA</strong> — Global Headquarters
+                <span class="location-sub">410 Terry Ave N · 100,000+ employees</span>
+              </div>
+              <span class="location-badge">HQ</span>
+            </article>
+            <article class="location-item">
+              <div class="location-pin" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="location-info">
+                <strong>New York, NY</strong> — East Coast Hub
+                <span class="location-sub">7 W 34th St · 25,000+ employees</span>
+              </div>
+            </article>
+            <article class="location-item">
+              <div class="location-pin" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="location-info">
+                <strong>London, UK</strong> — EMEA HQ
+                <span class="location-sub">1 Principal Place · 15,000+ employees</span>
+              </div>
+            </article>
+            <article class="location-item">
+              <div class="location-pin" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="location-info">
+                <strong>Dublin, Ireland</strong> — EU Operations
+                <span class="location-sub">Burlington Plaza · 8,000+ employees</span>
+              </div>
+            </article>
+            <article class="location-item">
+              <div class="location-pin" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="location-info">
+                <strong>Tokyo, Japan</strong> — APAC HQ
+                <span class="location-sub">Meguro, Tokyo · 12,000+ employees</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- === ACCORDION SECTION === -->
+      <section class="accordion-section card-section" aria-labelledby="accordion-title">
+        <h2 class="section-title" id="accordion-title">Frequently Asked Questions</h2>
+
+        <div class="accordion-list">
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-1" id="acc-btn-1">
+              <span>What industries does Acme Corporation serve?</span>
+              <svg class="accordion-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-panel" id="acc-panel-1" role="region" aria-labelledby="acc-btn-1">
+              <div class="accordion-body">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Acme Corporation operates across retail, cloud computing, digital entertainment, healthcare logistics, automotive technology, smart home devices, and fintech. The company's platform serves both B2C consumers and enterprise B2B clients in over 190 countries, with specialized solutions for the financial services, government, education, and manufacturing sectors.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-2" id="acc-btn-2">
+              <span>How many employees does Acme Corporation have?</span>
+              <svg class="accordion-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-panel" id="acc-panel-2" role="region" aria-labelledby="acc-btn-2">
+              <div class="accordion-body">
+                <p>As of the latest reporting period, Acme Corporation employs over 1.54 million full-time and part-time workers globally. This headcount spans fulfillment center operations, technology and engineering teams, corporate functions, Whole Foods operations, content creation, and customer service. The company is one of the largest private employers in the world.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-3" id="acc-btn-3">
+              <span>What is Acme Corporation's primary revenue model?</span>
+              <svg class="accordion-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-panel" id="acc-panel-3" role="region" aria-labelledby="acc-btn-3">
+              <div class="accordion-body">
+                <p>Acme generates revenue through multiple streams: online retail sales (1P and 3P marketplace), Acme Web Services subscription and usage fees, Prime membership subscriptions, digital advertising, Kindle and content ecosystem sales, and physical store revenues. AWS alone accounts for roughly 16% of total revenue but delivers the majority of operating profit, making cloud the highest-margin segment.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-4" id="acc-btn-4">
+              <span>Where are Acme Corporation's headquarters located?</span>
+              <svg class="accordion-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-panel" id="acc-panel-4" role="region" aria-labelledby="acc-btn-4">
+              <div class="accordion-body">
+                <p>Acme Corporation's primary corporate headquarters are located in Seattle, Washington, USA. The company also maintains a significant secondary headquarters campus in Arlington, Virginia (HQ2), alongside major regional hubs in London, Dublin, Luxembourg, Tokyo, Singapore, and Sydney. The company's fulfillment and logistics network spans all six inhabited continents.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-panel-5" id="acc-btn-5">
+              <span>How can I contact Acme Corporation's sales team?</span>
+              <svg class="accordion-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-panel" id="acc-panel-5" role="region" aria-labelledby="acc-btn-5">
+              <div class="accordion-body">
+                <p>Enterprise and SMB customers can reach Acme Corporation's sales team through the official website at acmecorp.com/contact-sales, or by calling the main enterprise line at +1 (206) 555-0100. For cloud services inquiries, a dedicated AWS enterprise team is available 24/7. Media and investor inquiries should be directed to the respective IR and PR departments listed on the corporate website.</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- === RECENT UPDATES (TIMELINE) === -->
+      <section class="updates-section card-section" aria-labelledby="updates-title">
+        <div class="section-header-row">
+          <h2 class="section-title" id="updates-title">Recent Updates</h2>
+          <a href="#" class="btn btn-outline btn-sm">View All</a>
+        </div>
+
+        <ol class="timeline" aria-label="Recent company updates">
+
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="2025-06-12">June 12, 2025</time>
+              <h3 class="timeline-title">Acme Corp Announces $10B Logistics Expansion</h3>
+              <p class="timeline-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. The company announced plans to open 25 new fulfillment centers across North America and Europe, adding 75,000 jobs over the next two years as part of its same-day delivery initiative.</p>
+              <a href="#" class="btn btn-text btn-sm">Read More →</a>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="2025-05-28">May 28, 2025</time>
+              <h3 class="timeline-title">Q1 2025 Earnings Beat Analyst Expectations</h3>
+              <p class="timeline-body">Acme Corporation reported Q1 2025 revenues of $143.3 billion, surpassing Wall Street estimates by 4.2%. Cloud segment grew 17% year-over-year, while advertising revenue reached a record $12.1 billion in the quarter.</p>
+              <a href="#" class="btn btn-text btn-sm">Read More →</a>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="2025-04-15">April 15, 2025</time>
+              <h3 class="timeline-title">New AI Research Lab Opened in London</h3>
+              <p class="timeline-body">Acme officially opened its new 200,000 sq ft AI research facility in London's King's Cross district. The lab will focus on large language model development, robotics, and computer vision applications for logistics and retail automation.</p>
+              <a href="#" class="btn btn-text btn-sm">Read More →</a>
+            </article>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <time class="timeline-date" datetime="2025-03-02">March 2, 2025</time>
+              <h3 class="timeline-title">Partnership with GlobalShip for Drone Delivery</h3>
+              <p class="timeline-body">Acme Corp formalized a strategic alliance with GlobalShip Technologies to expand drone delivery coverage to 50 additional metropolitan markets by Q4 2025, targeting 30-minute delivery windows for eligible orders under 5 lbs.</p>
+              <a href="#" class="btn btn-text btn-sm">Read More →</a>
+            </article>
+          </li>
+
+        </ol>
+      </section>
+
+    </main><!-- /main-content -->
+
+    <!-- ===== STICKY SIDEBAR ===== -->
+    <aside class="sidebar" id="sidebar" aria-label="Company snapshot">
+
+      <!-- Company Snapshot Card -->
+      <div class="sidebar-card snapshot-card">
+        <div class="snapshot-header">
+          <img
+            src="https://picsum.photos/seed/acme-logo/56/56"
+            alt="Acme Corp"
+            class="snapshot-logo"
+            width="56" height="56"
+            loading="lazy"
+          />
+          <div class="snapshot-title-wrap">
+            <h3 class="snapshot-company">Acme Corporation</h3>
+            <span class="snapshot-ticker">NASDAQ: ACME</span>
+          </div>
+        </div>
+
+        <ul class="snapshot-stats">
+          <li class="snapshot-stat">
+            <span class="ss-label">Revenue</span>
+            <span class="ss-value">$514.0B</span>
+          </li>
+          <li class="snapshot-stat">
+            <span class="ss-label">Employees</span>
+            <span class="ss-value">1.54M+</span>
+          </li>
+          <li class="snapshot-stat">
+            <span class="ss-label">Founded</span>
+            <span class="ss-value">1994</span>
+          </li>
+          <li class="snapshot-stat">
+            <span class="ss-label">HQ</span>
+            <span class="ss-value">Seattle, WA</span>
+          </li>
+          <li class="snapshot-stat">
+            <span class="ss-label">Industry</span>
+            <span class="ss-value">Technology</span>
+          </li>
+        </ul>
+
+        <div class="snapshot-actions">
+          <button class="btn btn-primary btn-full">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Contact Company
+          </button>
+          <button class="btn btn-outline btn-full">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Report
+          </button>
+        </div>
+      </div>
+
+      <!-- Similar Companies Card -->
+      <div class="sidebar-card">
+        <h3 class="sidebar-card-title">Similar Companies</h3>
+        <ul class="similar-companies">
+          <li class="similar-item">
+            <img src="https://picsum.photos/seed/sim1/40/40" alt="Beta Commerce" width="40" height="40" loading="lazy" class="similar-logo" />
+            <div class="similar-info">
+              <span class="similar-name">Beta Commerce Inc.</span>
+              <span class="similar-meta">500K employees · $280B</span>
+            </div>
+          </li>
+          <li class="similar-item">
+            <img src="https://picsum.photos/seed/sim2/40/40" alt="Gamma Cloud" width="40" height="40" loading="lazy" class="similar-logo" />
+            <div class="similar-info">
+              <span class="similar-name">Gamma Cloud Corp</span>
+              <span class="similar-meta">175K employees · $198B</span>
+            </div>
+          </li>
+          <li class="similar-item">
+            <img src="https://picsum.photos/seed/sim3/40/40" alt="Delta Tech" width="40" height="40" loading="lazy" class="similar-logo" />
+            <div class="similar-info">
+              <span class="similar-name">Delta Technologies</span>
+              <span class="similar-meta">220K employees · $310B</span>
+            </div>
+          </li>
+          <li class="similar-item">
+            <img src="https://picsum.photos/seed/sim4/40/40" alt="Omega Systems" width="40" height="40" loading="lazy" class="similar-logo" />
+            <div class="similar-info">
+              <span class="similar-name">Omega Systems Ltd</span>
+              <span class="similar-meta">90K employees · $95B</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Data Quality Card -->
+      <div class="sidebar-card">
+        <h3 class="sidebar-card-title">Data Confidence</h3>
+        <div class="confidence-bars">
+          <div class="conf-item">
+            <span class="conf-label">Contact Accuracy</span>
+            <div class="conf-bar-wrap" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="Contact accuracy 94%">
+              <div class="conf-bar" style="--bar-width: 94%"></div>
+            </div>
+            <span class="conf-pct">94%</span>
+          </div>
+          <div class="conf-item">
+            <span class="conf-label">Financial Data</span>
+            <div class="conf-bar-wrap" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Financial data accuracy 88%">
+              <div class="conf-bar" style="--bar-width: 88%"></div>
+            </div>
+            <span class="conf-pct">88%</span>
+          </div>
+          <div class="conf-item">
+            <span class="conf-label">Tech Stack</span>
+            <div class="conf-bar-wrap" role="progressbar" aria-valuenow="79" aria-valuemin="0" aria-valuemax="100" aria-label="Tech stack accuracy 79%">
+              <div class="conf-bar" style="--bar-width: 79%"></div>
+            </div>
+            <span class="conf-pct">79%</span>
+          </div>
+        </div>
+        <p class="conf-note">Last updated: June 2025</p>
+      </div>
+
+    </aside><!-- /sidebar -->
+
+  </div><!-- /page-layout -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-mark">DH</div>
+          <span class="logo-text">DataHub</span>
+        </div>
+        <p class="footer-tagline">The most comprehensive B2B intelligence platform. Find the right companies, contacts, and intent signals.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="DataHub on LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="DataHub on Twitter">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav-col">
+          <h4 class="footer-nav-title">Product</h4>
+          <ul>
+            <li><a href="#">Company Search</a></li>
+            <li><a href="#">Contact Search</a></li>
+            <li><a href="#">Intent Data</a></li>
+            <li><a href="#">Enrichment API</a></li>
+            <li><a href="#">Browser Extension</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h4 class="footer-nav-title">Solutions</h4>
+          <ul>
+            <li><a href="#">Sales Teams</a></li>
+            <li><a href="#">Marketing Teams</a></li>
+            <li><a href="#">RevOps</a></li>
+            <li><a href="#">Recruiting</a></li>
+            <li><a href="#">Enterprise</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h4 class="footer-nav-title">Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Webinars</a></li>
+            <li><a href="#">API Docs</a></li>
+            <li><a href="#">Data Quality</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h4 class="footer-nav-title">Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Investors</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copy">&copy; 2025 DataHub Inc. All rights reserved.</p>
+        <nav aria-label="Legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+          <a href="#">Do Not Sell My Data</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
